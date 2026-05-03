@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Grocery Mobile",
+    "slug": "grocery-mobile",
+    "scheme": "grocerymobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F8FAF7"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.grocerymobile.app"
+    },
+    "android": {
+      "package": "com.grocerymobile.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F8FAF7"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "0174734e-79df-464b-a0b0-761da2fbf2ce"
+      }
+    }
+  }
+}
